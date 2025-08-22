@@ -1,0 +1,23 @@
+BODY{
+    background-color: whitesmoke;
+}
+#box{
+    padding: 50px;
+    margin: 30px;
+
+    background-color: limegreen;
+}
+.blue{
+    color: midnightblue;
+
+}
+.red{
+    color: red;
+}
+
+
+
+
+
+
+
